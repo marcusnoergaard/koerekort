@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hvad koster et kørekort? Sammenlign køreskoler i Danmark</title>
+<meta name="description" content="Sammenlign priser på kørekort til bil (lovpakke, kategori B) hos køreskoler i hele Danmark. Filtrer efter by, region og pris.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Kørekort kategori B · lovpakker</p>
+    <h1>Hvad koster et kørekort<span class="q">?</span></h1>
+    <p class="lead">Sammenlign lovpakkepriser hos <strong id="antal">…</strong> køreskoler i <strong id="antalByer">…</strong> byer. Filtrer efter by, region og budget, og find den billigste i dit område.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+  <section class="filters" aria-label="Filtre">
+    <label class="f-search">Søg
+      <input id="q" type="search" placeholder="Køreskole, adresse eller by" autocomplete="off">
+    </label>
+    <label>Region
+      <select id="region"><option value="">Hele landet</option></select>
+    </label>
+    <label>By
+      <select id="by"><option value="">Alle byer</option></select>
+    </label>
+    <label>Sortér
+      <select id="sort">
+        <option value="pris">Billigst først</option>
+        <option value="-pris">Dyrest først</option>
+        <option value="navn">Navn A–Å</option>
+        <option value="by">By</option>
+      </select>
+    </label>
+    <label class="f-range">Maks. pris: <output id="maxOut"></output>
+      <input id="max" type="range" step="100">
+    </label>
+    <div class="f-checks">
+      <label class="check"><input id="total" type="checkbox"> Vis samlet pris inkl. gebyrer</label>
+      <label class="check"><input id="egen" type="checkbox"> Kun priser fra skolens egen hjemmeside</label>
+    </div>
+  </section>
+
+  <div class="results-head">
+    <h2 id="count">…</h2>
+    <button id="reset" class="link" type="button">Nulstil filtre</button>
+  </div>
+
+  <div class="layout">
+    <ol id="list" class="list"></ol>
+    <aside class="side">
+      <h3>Gennemsnit pr. by</h3>
+      <p class="muted small">Klik på en by for at filtrere.</p>
+      <ul id="cities" class="cities"></ul>
+      <div class="box">
+        <h3>Det skal du også betale</h3>
+        <p class="small">Lovpakken dækker teori, manøvrebane, kørelektioner og glatbane. Oven i kommer typisk:</p>
+        <ul class="fees small">
+          <li><span>Prøvegebyr (Færdselsstyrelsen)</span><b id="fee1"></b></li>
+          <li><span>Førstehjælpskursus, ca.</span><b id="fee2"></b></li>
+          <li><span>Lægeattest, ca.</span><b id="fee3"></b></li>
+        </ul>
+        <p class="small muted">Leje af skolevogn til køreprøven og ekstra køretimer kan komme oveni. Tjek altid hos køreskolen.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="foot small muted">
+    <p>Priserne er vejledende lovpakkepriser for kørekort til bil og kan have ændret sig. Data er samlet fra køreskolernes egne hjemmesider og fra teoritjek.dk, sidst opdateret <span id="upd"></span>. Bekræft altid prisen direkte hos køreskolen, før du tilmelder dig.</p>
+  </footer>
+</main>
+
+<template id="tpl">
+  <li class="card">
+    <div class="c-main">
+      <h3 class="c-name"></h3>
+      <p class="c-addr"></p>
+      <p class="c-meta"></p>
+    </div>
+    <div class="c-price">
+      <strong></strong>
+      <span class="c-sub"></span>
+    </div>
+  </li>
+</template>
+<script src="app.js"></script>
+</body>
+</html>
