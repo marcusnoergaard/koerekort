@@ -185,6 +185,18 @@
    "id": "vejen-lisbeths-koereskole-vejen"
   },
   {
+   "navn": "Den Fede Køreskole",
+   "by": "Hillerød",
+   "adresse": "",
+   "pris": 11000,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://denfedekoreskole.dk/",
+   "egen": true,
+   "region": "Hovedstaden",
+   "postnr": "3400",
+   "id": "hilleroed-den-fede-koereskole"
+  },
+  {
    "navn": "Odense Køreskole",
    "by": "Odense",
    "adresse": "Ørbækvej 101",
@@ -243,6 +255,18 @@
    "region": "Sjælland",
    "postnr": "4000",
    "id": "roskilde-bellabilist"
+  },
+  {
+   "navn": "Gaards Køreskole",
+   "by": "Hillerød",
+   "adresse": "",
+   "pris": 11900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.gaards.dk/prisliste",
+   "egen": true,
+   "region": "Hovedstaden",
+   "postnr": "3400",
+   "id": "hilleroed-gaards-koereskole"
   },
   {
    "navn": "Heyway Trafikskole",
@@ -327,6 +351,18 @@
    "region": "Hovedstaden",
    "postnr": "2730",
    "id": "herlev-herlev-bymidte-koereskole"
+  },
+  {
+   "navn": "Køge Køreskole",
+   "by": "Køge",
+   "adresse": "",
+   "pris": 11995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://koege-koereskole.dk/priser/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4600",
+   "id": "koege-koege-koereskole"
   },
   {
    "navn": "Alliance Trafikskole - Amager",
@@ -591,6 +627,30 @@
    "region": "Nordjylland",
    "postnr": "9000-9220",
    "id": "aalborg-aalborgdrive"
+  },
+  {
+   "navn": "Køreskolen 4700",
+   "by": "Næstved",
+   "adresse": "",
+   "pris": 12995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://koreskolen4700.dk/priser.html",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4700",
+   "id": "naestved-koereskolen-4700"
+  },
+  {
+   "navn": "Campus Køreskole",
+   "by": "Køge",
+   "adresse": "",
+   "pris": 12995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://campuskoreskole.dk/priser/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4600",
+   "id": "koege-campus-koereskole"
   },
   {
    "navn": "Trafik Zonen",
@@ -989,6 +1049,18 @@
    "id": "koebenhavn-lz-koereskole-koebenhavn"
   },
   {
+   "navn": "Svingpunkt",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 13500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://svingpunkt.dk/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-svingpunkt"
+  },
+  {
    "navn": "Højby Køreskole",
    "by": "Odense",
    "adresse": "Højbyvej 48",
@@ -1073,6 +1145,18 @@
    "id": "vejle-city-koereskolen-vejle"
   },
   {
+   "navn": "MAG Køreskole",
+   "by": "Hillerød",
+   "adresse": "",
+   "pris": 13900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.magkoreskole.dk/priser",
+   "egen": true,
+   "region": "Hovedstaden",
+   "postnr": "3400",
+   "id": "hilleroed-mag-koereskole"
+  },
+  {
    "navn": "Schaarups Køreskole",
    "by": "Roskilde",
    "adresse": "Slagteristræde 4",
@@ -1083,6 +1167,18 @@
    "region": "Sjælland",
    "postnr": "4000",
    "id": "roskilde-schaarups-koereskole"
+  },
+  {
+   "navn": "Køge Bugt Køreskole",
+   "by": "Køge",
+   "adresse": "",
+   "pris": 13950,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://koge-bugt-koreskole.dk/priser/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4600",
+   "id": "koege-koege-bugt-koereskole"
   },
   {
    "navn": "Vejgaard-Hasseris-Vestbyens Driving School",
@@ -1241,6 +1337,30 @@
    "id": "aarhus-tip-top-trafik-aarhus"
   },
   {
+   "navn": "Driving Academy",
+   "by": "Fredericia",
+   "adresse": "",
+   "pris": 14000,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.driving-academy.net/priser/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "7000",
+   "id": "fredericia-driving-academy"
+  },
+  {
+   "navn": "Lisbeths Køreskole - Fredericia",
+   "by": "Fredericia",
+   "adresse": "",
+   "pris": 14000,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.lisbeth.dk/fredericia/bil-koerekort/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "7000",
+   "id": "fredericia-lisbeths-koereskole-fredericia"
+  },
+  {
    "navn": "MeDrive",
    "by": "København",
    "adresse": "Tomsgårdsvej 1",
@@ -1299,6 +1419,18 @@
    "region": "Hovedstaden",
    "postnr": "1800-2000",
    "id": "frederiksberg-tip-top-trafik-frederiksberg"
+  },
+  {
+   "navn": "Kort og Godt Køreskole",
+   "by": "Hillerød",
+   "adresse": "",
+   "pris": 14200,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.kortoggodtkoreskole.dk/",
+   "egen": true,
+   "region": "Hovedstaden",
+   "postnr": "3400",
+   "id": "hilleroed-kort-og-godt-koereskole"
   },
   {
    "navn": "Grøn Køreskole",
@@ -1529,6 +1661,18 @@
    "id": "kolding-mortens-koereskole"
   },
   {
+   "navn": "SH1FT",
+   "by": "Sønderborg",
+   "adresse": "",
+   "pris": 14500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://sh1ft.dk/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "6400",
+   "id": "soenderborg-sh1ft"
+  },
+  {
    "navn": "First Drive",
    "by": "Frederiksberg",
    "adresse": "Bag Søndermarken 1",
@@ -1563,6 +1707,18 @@
    "region": "Sjælland",
    "postnr": "4000",
    "id": "roskilde-roskilde-trafikskole"
+  },
+  {
+   "navn": "Hallgrens Køreskole",
+   "by": "Næstved",
+   "adresse": "",
+   "pris": 14695,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://hallgrenskoereskole.dk/pakker/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4700",
+   "id": "naestved-hallgrens-koereskole"
   },
   {
    "navn": "Fjordager Køreskole",
@@ -1625,6 +1781,30 @@
    "id": "herning-citykoereskolen"
   },
   {
+   "navn": "Hillerød C Køreskole",
+   "by": "Hillerød",
+   "adresse": "",
+   "pris": 14850,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://hillerodckoreskole.dk/pris-koerekort/",
+   "egen": true,
+   "region": "Hovedstaden",
+   "postnr": "3400",
+   "id": "hilleroed-hilleroed-c-koereskole"
+  },
+  {
+   "navn": "Davids Køreskole",
+   "by": "Næstved",
+   "adresse": "",
+   "pris": 14899,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://dsknaestved.dk/hvad-koster-et-koerekort-naestved/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4700",
+   "id": "naestved-davids-koereskole"
+  },
+  {
    "navn": "Bolbro Køreskole",
    "by": "Odense",
    "adresse": "Christmas Møllers Vej 25",
@@ -1647,6 +1827,18 @@
    "region": "Hovedstaden",
    "postnr": "1000-2450",
    "id": "koebenhavn-trafikskolerne-amager"
+  },
+  {
+   "navn": "Majbritts Køreskole",
+   "by": "Slagelse",
+   "adresse": "",
+   "pris": 14950,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://koreskole-slagelse.dk/priser/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4200",
+   "id": "slagelse-majbritts-koereskole"
   },
   {
    "navn": "Bryggens Trafik",
@@ -1695,6 +1887,18 @@
    "region": "Nordjylland",
    "postnr": "9000-9220",
    "id": "aalborg-guldkortet-aalborg"
+  },
+  {
+   "navn": "Hugos Køreskole",
+   "by": "Køge",
+   "adresse": "",
+   "pris": 14995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://hugos-koreskole.dk/priser.html",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4600",
+   "id": "koege-hugos-koereskole"
   },
   {
    "navn": "Din Min Trafik",
@@ -1887,6 +2091,18 @@
    "region": "Hovedstaden",
    "postnr": "1800-2000",
    "id": "frederiksberg-topgeartrafik"
+  },
+  {
+   "navn": "KKORT.NU",
+   "by": "Næstved",
+   "adresse": "",
+   "pris": 15345,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://kkort.nu/priser/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4700",
+   "id": "naestved-kkort-nu"
   },
   {
    "navn": "Vesterbro Ny Køreskole",
@@ -2249,6 +2465,30 @@
    "id": "aarhus-driveteam-aarhus-n"
   },
   {
+   "navn": "Køreskole N",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 15995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://koreskole-n.dk/priser.aspx",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-koereskole-n"
+  },
+  {
+   "navn": "Byens Køreskole",
+   "by": "Næstved",
+   "adresse": "",
+   "pris": 15995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://byens-k.dk/priser-koerekort/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4700",
+   "id": "naestved-byens-koereskole"
+  },
+  {
    "navn": "Prydsø Køreskole",
    "by": "Aalborg",
    "adresse": "Algade 67",
@@ -2369,6 +2609,18 @@
    "id": "herning-lottes-koereskole"
   },
   {
+   "navn": "Funder Køreskole",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 16450,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://funderkoreskole.dk/priser",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-funder-koereskole"
+  },
+  {
    "navn": "Aaby's Køreskole",
    "by": "Horsens",
    "adresse": "Claus Cortsens Gade 29",
@@ -2391,6 +2643,18 @@
    "region": "Midtjylland",
    "postnr": "8900",
    "id": "randers-din-koereskole-randers"
+  },
+  {
+   "navn": "Næstved Køreskole",
+   "by": "Næstved",
+   "adresse": "",
+   "pris": 16495,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.naestvedkoreskole.dk/priser",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4700",
+   "id": "naestved-naestved-koereskole"
   },
   {
    "navn": "Vesterport Trafikskole",
@@ -2537,6 +2801,18 @@
    "id": "odense-centrum-koereskole-odense"
   },
   {
+   "navn": "Kim A's Køreskole",
+   "by": "Svendborg",
+   "adresse": "",
+   "pris": 16500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://koereskole-svendborg.dk/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "5700",
+   "id": "svendborg-kim-a-s-koereskole"
+  },
+  {
    "navn": "Driveteam - Aarhus C",
    "by": "Aarhus",
    "adresse": "Skanderborgvej 32",
@@ -2547,6 +2823,30 @@
    "region": "Midtjylland",
    "postnr": "8000-8270",
    "id": "aarhus-driveteam-aarhus-c"
+  },
+  {
+   "navn": "Egekjærs Trafikskole",
+   "by": "Slagelse",
+   "adresse": "",
+   "pris": 16750,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://egekjaers.dk/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4200",
+   "id": "slagelse-egekjaers-trafikskole"
+  },
+  {
+   "navn": "Brians Køreskole",
+   "by": "Slagelse",
+   "adresse": "",
+   "pris": 16800,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://briansk%C3%B8reskole.dk/priser",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4200",
+   "id": "slagelse-brians-koereskole"
   },
   {
    "navn": "Din Køreskole Horsens",
@@ -2607,6 +2907,54 @@
    "region": "Syddanmark",
    "postnr": "6600",
    "id": "vejen-lonnie-ibh-koereskole"
+  },
+  {
+   "navn": "Valbjørns Køreskole",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 16900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://valbjornskoreskole.dk/priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-valbjoerns-koereskole"
+  },
+  {
+   "navn": "Munchs Køreskole",
+   "by": "Svendborg",
+   "adresse": "",
+   "pris": 16900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.svendborgkoereskole.dk/korekort-svendborg-priser/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "5700",
+   "id": "svendborg-munchs-koereskole"
+  },
+  {
+   "navn": "Kaspers Køreskole (Bliv Bilist)",
+   "by": "Fredericia",
+   "adresse": "",
+   "pris": 16900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://blivbilist.dk/bliv-bilist-koereskole-fredericia/priser/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "7000",
+   "id": "fredericia-kaspers-koereskole-bliv-bilist"
+  },
+  {
+   "navn": "Fynboens Køreskole",
+   "by": "Fredericia",
+   "adresse": "",
+   "pris": 16900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://fynboenskoreskole.dk/priser-korekort-fredericia/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "7000",
+   "id": "fredericia-fynboens-koereskole"
   },
   {
    "navn": "Bøjes Køreskole",
@@ -2705,6 +3053,30 @@
    "id": "helsingoer-elite-koereskole"
   },
   {
+   "navn": "Køreskolen Køreklar",
+   "by": "Svendborg",
+   "adresse": "",
+   "pris": 17000,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.koereklar-svendborg.dk/4-priser.html",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "5700",
+   "id": "svendborg-koereskolen-koereklar"
+  },
+  {
+   "navn": "Kims Køreskole",
+   "by": "Sønderborg",
+   "adresse": "",
+   "pris": 17000,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://kimkoreskole.dk/priser/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "6400",
+   "id": "soenderborg-kims-koereskole"
+  },
+  {
    "navn": "Åløkke Køreskole",
    "by": "Odense",
    "adresse": "Rugårdsvej 54",
@@ -2715,6 +3087,114 @@
    "region": "Syddanmark",
    "postnr": "5000-5270",
    "id": "odense-aaloekke-koereskole"
+  },
+  {
+   "navn": "Alsgades Køreskole",
+   "by": "Sønderborg",
+   "adresse": "",
+   "pris": 17495,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://alsgades.dk/priser-paa-koerekort/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "6400",
+   "id": "soenderborg-alsgades-koereskole"
+  },
+  {
+   "navn": "Favrskov Køreskole",
+   "by": "Favrskov",
+   "adresse": "",
+   "pris": 17495,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://f-ks.dk/koerekort-pris",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8370-8382",
+   "id": "favrskov-favrskov-koereskole"
+  },
+  {
+   "navn": "DriveSeif",
+   "by": "Viborg",
+   "adresse": "",
+   "pris": 17500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://driveseif.dk/priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8800",
+   "id": "viborg-driveseif"
+  },
+  {
+   "navn": "Autoskolen v/ Claus Andersen",
+   "by": "Slagelse",
+   "adresse": "",
+   "pris": 17500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://autoskolen.com/priser",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4200",
+   "id": "slagelse-autoskolen-v-claus-andersen"
+  },
+  {
+   "navn": "Køreskolen Lynge",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 17750,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://lyngekort.dk/priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-koereskolen-lynge"
+  },
+  {
+   "navn": "Kørekort Viborg (Kenneths Køreskole)",
+   "by": "Viborg",
+   "adresse": "",
+   "pris": 17800,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://korekortviborg.dk/priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8800",
+   "id": "viborg-koerekort-viborg-kenneths-koereskole"
+  },
+  {
+   "navn": "Slagelse Køreskole",
+   "by": "Slagelse",
+   "adresse": "",
+   "pris": 17899,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.slagelsekoereskole.dk/",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4200",
+   "id": "slagelse-slagelse-koereskole"
+  },
+  {
+   "navn": "Silkeborg Køreskole",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 17900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://s-ks.dk/priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-silkeborg-koereskole"
+  },
+  {
+   "navn": "HM Køreskole",
+   "by": "Hillerød",
+   "adresse": "",
+   "pris": 17900,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://hmkoreskole.dk/koerekort.aspx",
+   "egen": true,
+   "region": "Hovedstaden",
+   "postnr": "3400",
+   "id": "hilleroed-hm-koereskole"
   },
   {
    "navn": "Jimmy Kørelærer",
@@ -2741,6 +3221,30 @@
    "id": "helsingoer-select-koereskole"
   },
   {
+   "navn": "Viborg Køreskole",
+   "by": "Viborg",
+   "adresse": "",
+   "pris": 17995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://viborgkoreskole.dk/priser",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8800",
+   "id": "viborg-viborg-koereskole"
+  },
+  {
+   "navn": "Route 36 Køreskole",
+   "by": "Viborg",
+   "adresse": "",
+   "pris": 17995,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://36.dk/vores-priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8800",
+   "id": "viborg-route-36-koereskole"
+  },
+  {
    "navn": "Kruses Køreskole",
    "by": "Frederiksberg",
    "adresse": "Godthåbsvej 93A",
@@ -2751,6 +3255,90 @@
    "region": "Hovedstaden",
    "postnr": "1800-2000",
    "id": "frederiksberg-kruses-koereskole"
+  },
+  {
+   "navn": "City Køreskolen Silkeborg",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 18000,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.citykoer.dk/koerekort.aspx",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-city-koereskolen-silkeborg"
+  },
+  {
+   "navn": "Hennings Køreskole",
+   "by": "Holstebro",
+   "adresse": "",
+   "pris": 18200,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.henningskoreskole.dk/koerekort/bil",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "7500",
+   "id": "holstebro-hennings-koereskole"
+  },
+  {
+   "navn": "Mettes Køreskole",
+   "by": "Holbæk",
+   "adresse": "",
+   "pris": 18200,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://metteskoreskole.dk/priser",
+   "egen": true,
+   "region": "Sjælland",
+   "postnr": "4300",
+   "id": "holbaek-mettes-koereskole"
+  },
+  {
+   "navn": "Bentzens Køreskole",
+   "by": "Silkeborg",
+   "adresse": "",
+   "pris": 18400,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://bentzenskoreskole.dk/priser/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "8600",
+   "id": "silkeborg-bentzens-koereskole"
+  },
+  {
+   "navn": "Holstebro Køreskole",
+   "by": "Holstebro",
+   "adresse": "",
+   "pris": 18500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://www.holstebrokoreskole.dk/korekort-pris/",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "7500",
+   "id": "holstebro-holstebro-koereskole"
+  },
+  {
+   "navn": "Køreskolen Midt/Vest",
+   "by": "Holstebro",
+   "adresse": "",
+   "pris": 19190,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://ks-midtvest.dk/priser.html",
+   "egen": true,
+   "region": "Midtjylland",
+   "postnr": "7500",
+   "id": "holstebro-koereskolen-midt-vest"
+  },
+  {
+   "navn": "Als Trafikskole",
+   "by": "Sønderborg",
+   "adresse": "",
+   "pris": 19500,
+   "kilde": "Køreskolens hjemmeside",
+   "kildeUrl": "https://alstrafik.dk/priser/",
+   "egen": true,
+   "region": "Syddanmark",
+   "postnr": "6400",
+   "id": "soenderborg-als-trafikskole"
   }
  ]
 }
