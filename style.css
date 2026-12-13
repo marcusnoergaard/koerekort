@@ -80,3 +80,7 @@ h1 .q{color:var(--yellow)}
   .bar{margin-left:0}
 }
 @media (max-width:520px){.stat b{font-size:22px}}
+
+.more{display:block;width:100%;margin-top:10px;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font:inherit;font-weight:600;cursor:pointer;min-height:44px}
+.more:hover{border-color:var(--road)}
+.card.nopris .c-price strong{font-size:17px;color:var(--muted);font-family:Inter,sans-serif;font-weight:600}
